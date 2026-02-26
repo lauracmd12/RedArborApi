@@ -1,0 +1,28 @@
+## Build y compilación
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Rider / JetBrains
+.idea/
+
+## VS Code
+.vscode/
+
+## Base de datos SQLite (se crea automáticamente al correr la app)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+## Secrets y configuración local
+appsettings.Local.json
+*.env
+.env
+
+## Publicación
+publish/
