@@ -14,7 +14,6 @@ obj/
 .vscode/
 
 ## Base de datos SQLite (se crea automáticamente al correr la app)
-*.db
 *.db-journal
 *.db-wal
 *.db-shm
